@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSM Technopack · Vídeos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;500;700&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/csm.css">
+</head>
+<body>
+<div class="dashboard-container">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div style="width:28px;height:28px;background:var(--red);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff;flex-shrink:0"><i class="fa-solid fa-headset"></i></div>
+      <span class="sidebar-brand-name">CSM Technopack</span>
+      <button class="icon-btn toggle-sidebar-btn" id="toggleSidebar"><i class="fa-solid fa-chevron-left"></i></button>
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <li><a href="csm_dashboard.html"><i class="fa-solid fa-chart-line"></i> <span>Dashboard</span></a></li>
+        <li><a href="csm_contacts.html"><i class="fa-solid fa-address-book"></i> <span>Contatos Chave</span></a></li>
+        <li><a href="csm_forms.html"><i class="fa-solid fa-file-alt"></i> <span>Formulários</span></a></li>
+        <li><a href="csm_youtube.html"><i class="fa-brands fa-youtube"></i> <span>Vídeos</span></a></li>
+        <li><a href="csm_linkedin.html"><i class="fa-brands fa-linkedin"></i> <span>LinkedIn Feed</span></a></li>
+        <li><a href="csm_settings.html"><i class="fa-solid fa-gear"></i> <span>Configurações</span></a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-footer">
+      <button id="themeBtn"><i class="fa-solid fa-moon" id="themeIcon"></i> <span>Alternar Tema</span></button>
+      <button id="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i> <span>Sair</span></button>
+    </div>
+  </aside>
+
+  <div class="main-content">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="icon-btn mobile-only" id="mobileMenu" style="display:none"><i class="fa-solid fa-bars"></i></button>
+        <h1 class="topbar-title">Vídeos de Capacitação</h1>
+      </div>
+      <div class="topbar-actions">
+        <a href="https://www.youtube.com/@ITWTechnopack" target="_blank" class="btn-secondary" style="text-decoration:none">
+          <i class="fa-brands fa-youtube" style="color:#ef4444"></i> Ver Canal
+        </a>
+        <button class="icon-btn"><i class="fa-solid fa-bell"></i></button>
+      </div>
+    </header>
+
+    <div class="page-content">
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">Últimos Vídeos do Canal ITW Technopack</div>
+          <span style="font-size:12px;color:var(--text-muted)">Clique no vídeo para reproduzir</span>
+        </div>
+        <div class="youtube-grid" id="youtubeVideosGrid"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="overlay"></div>
+<button class="support-fab" id="supportEmailBtn" title="Suporte por e-mail"><i class="fa-solid fa-envelope"></i></button>
+
+<!-- Modal Suporte -->
+<div class="modal-overlay" id="supportModal">
+  <div class="modal-content">
+    <div class="modal-header"><h3 class="modal-title"><i class="fa-solid fa-envelope" style="color:var(--red-light);margin-right:8px"></i>Enviar para Suporte</h3><button class="modal-close-btn" id="closeSupportModal"><i class="fa-solid fa-xmark"></i></button></div>
+    <div class="modal-body">
+      <div class="field"><label>Categoria</label><select id="supportCategory" style="width:100%;padding:10px 12px;background:var(--bg2);border:1px solid var(--divider);border-radius:8px;color:var(--text);font-family:'Barlow',sans-serif;outline:none"><option>Geral</option><option>Qualidade</option><option>Entrega</option><option>Financeiro</option><option>Técnico</option></select></div>
+      <div class="field"><label>Assunto</label><input type="text" id="supportSubject" placeholder="Assunto"></div>
+      <div class="field"><label>Mensagem</label><textarea id="supportMessage" rows="4" placeholder="Detalhe..." style="width:100%;padding:10px;background:var(--bg2);border:1px solid var(--divider);border-radius:8px;color:var(--text);font-family:'Barlow',sans-serif;outline:none;resize:vertical"></textarea></div>
+    </div>
+    <div class="modal-footer"><button class="btn-secondary" id="cancelSupportModal">Cancelar</button><button class="btn-primary" id="sendSupportBtn"><i class="fa-solid fa-paper-plane"></i> Enviar</button></div>
+  </div>
+</div>
+<div id="contactModal" style="display:none"></div>
+<div id="linkModal" style="display:none"></div>
+<script src="js/csm_script.js"></script>
+</body>
+</html>

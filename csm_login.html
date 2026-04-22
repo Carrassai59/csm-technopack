@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSM Technopack · Login</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;500;700&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+<div class="bg-lines"><span></span><span></span><span></span><span></span></div>
+
+<div class="login-wrapper">
+  <div class="login-card">
+    <div class="brand">
+      <div style="width:64px;height:64px;background:var(--red);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:28px;color:#fff;box-shadow:0 6px 20px rgba(200,16,46,0.35)">
+        <i class="fa-solid fa-headset"></i>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">CSM Technopack</span>
+        <span class="brand-sub">Portal do Cliente</span>
+      </div>
+    </div>
+
+    <h1 class="login-heading">Acesso <strong>Exclusivo</strong></h1>
+    <p class="login-sub">Insira suas credenciais para acessar o portal.</p>
+
+    <div class="error-msg" id="errorMsg">
+      <i class="fa-solid fa-circle-exclamation"></i>
+      <span id="errorText"></span>
+    </div>
+
+    <div class="field">
+      <input type="text" id="username" placeholder=" " autocomplete="username">
+      <label for="username">Usuário</label>
+      <i class="fa-solid fa-user field-icon"></i>
+    </div>
+    <div class="field">
+      <input type="password" id="password" placeholder=" " autocomplete="current-password">
+      <label for="password">Senha</label>
+      <i class="fa-solid fa-lock field-icon"></i>
+      <button type="button" class="toggle-pw" id="togglePw"><i class="fa-solid fa-eye" id="eyeIcon"></i></button>
+    </div>
+
+    <button type="button" class="btn-login" id="btnLogin">
+      <span class="btn-text">Entrar no Portal</span>
+      <span class="spinner"></span>
+    </button>
+
+    <div class="login-footer">
+      Esqueceu sua senha? <a href="#">Recuperar acesso</a> &nbsp;·&nbsp;
+      <a href="login.html">Portal KAP</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/csm_script.js"></script>
+</body>
+</html>
